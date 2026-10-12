@@ -15,3 +15,14 @@ terraform.tfvars
 
 # Logs
 *.log
+
+# .NET build files
+worker/obj/
+worker/bin/
+
+# Node dependencies
+result/node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
