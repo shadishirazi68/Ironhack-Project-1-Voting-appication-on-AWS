@@ -14,7 +14,7 @@
         name: python3-requests
         state: present
 
-    - name: Create the PostgreSQL data volume
+    - name: Create PostgreSQL 
       community.docker.docker_volume:
         name: db-data
         state: present
